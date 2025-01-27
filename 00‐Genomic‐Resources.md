@@ -153,8 +153,12 @@ see also:
 
 - `Porites_evermanni_CDS.fasta` - https://gannet.fish.washington.edu/kdurkin1/deep-dive/E-Peve/data/Porites_evermanni_CDS.fasta
 
-Constructed by extracting and aligning all CDS sequences from the gff `Porites_evermanni_v1.annot.gff` (https://gannet.fish.washington.edu/kdurkin1/deep-dive/E-Peve/data/Porites_evermanni_v1.annot.gff, downloaded from https://www.genoscope.cns.fr/corals/genomes.html March 11, 2022) with scaffold `Porites_evermanni_v1.fa` (https://gannet.fish.washington.edu/kdurkin1/deep-dive/E-Peve/data/Porites_evermanni_v1.fa, downloaded from https://www.genoscope.cns.fr/corals/genomes.html March 11, 2022). 
-Code for transcripts fasta construction here: https://github.com/urol-e5/deep-dive/blob/main/E-Peve/code/12-Peve-RNAseq-kallisto.md
+Constructed by extracting and aligning all CDS sequences from:
+
+- `Porites_evermanni_v1.annot.gff` (https://gannet.fish.washington.edu/kdurkin1/deep-dive/E-Peve/data/Porites_evermanni_v1.annot.gff, downloaded from https://www.genoscope.cns.fr/corals/genomes.html March 11, 2022)
+- `Porites_evermanni_v1.fa` (https://gannet.fish.washington.edu/kdurkin1/deep-dive/E-Peve/data/Porites_evermanni_v1.fa, downloaded from https://www.genoscope.cns.fr/corals/genomes.html March 11, 2022).
+ 
+Code for transcripts FastA construction here: https://github.com/urol-e5/deep-dive/blob/main/E-Peve/code/12-Peve-RNAseq-kallisto.md
 
 ### sRNA
 
