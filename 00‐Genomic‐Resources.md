@@ -209,13 +209,13 @@ _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369
 
 ### Genes
 
-- `Pocillopora_meandrina_HIv1.genes-validated.gff3`: https://github.com/urol-e5/deep-dive-expression/raw/f62c6d01e04ef0007f2f53af84181481d64d29c1/F-Ptuh/data/Pocillopora_meandrina_HIv1.genes-validated.gff3
+- `Pocillopora_meandrina_HIv1.genes-validated.gff3`: https://github.com/urol-e5/timeseries_molecular/blob/e4361d794b8a6887bc80a979491cb931e93f3e2a/F-Ptua/data/Pocillopora_meandrina_HIv1.genes-validated.gff3
 
-  - Code: [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/deep-dive-expression/blob/616189c93aece1c961ae2212368e80ea8c0cc860/F-Ptuh/code/00.00-genome-GFF-formatting.Rmd) (commit: `616189c`)
+  - Code: [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/timeseries_molecular/blob/e4361d794b8a6887bc80a979491cb931e93f3e2a/F-Ptua/code/00.00-genome-GFF-formatting.Rmd) (commit: `e4361d7`)
 
-- `Pocillopora_meandrina_HIv1.genes-validated.gtf`: https://github.com/urol-e5/deep-dive-expression/raw/f62c6d01e04ef0007f2f53af84181481d64d29c1/F-Ptuh/data/Pocillopora_meandrina_HIv1.genes-validated.gtf
+- `Pocillopora_meandrina_HIv1.genes-validated.gtf`: https://github.com/urol-e5/timeseries_molecular/blob/e4361d794b8a6887bc80a979491cb931e93f3e2a/F-Ptua/data/Pocillopora_meandrina_HIv1.genes-validated.gtf
 
-  - Code: [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/deep-dive-expression/blob/616189c93aece1c961ae2212368e80ea8c0cc860/F-Ptuh/code/00.00-genome-GFF-formatting.Rmd) (commit: `616189c`)
+  - Code: [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/timeseries_molecular/blob/e4361d794b8a6887bc80a979491cb931e93f3e2a/F-Ptua/code/00.00-genome-GFF-formatting.Rmd) (commit: `e4361d7`)
 
 ### Transposable Elements via Repeat Masker
 (https://github.com/urol-e5/deep-dive/issues/4)
