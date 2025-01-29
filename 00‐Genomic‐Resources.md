@@ -88,6 +88,12 @@ Average sequence length: 2978815.61 bp
 
 - `Apulchra-genome.gtf` - https://gannet.fish.washington.edu/seashell/bu-github/deep-dive-expression/D-Apul/data/Apulchra-genome.gtf
 
+- [Bisulfite_Genome.tar.gz](https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/D-Apul/data/Bisulfite_Genome.tar.gz) (1.3GB): `https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/D-Apul/data/Bisulfite_Genome.tar.gz`
+
+  - MD5 = `399a196fc1dfc202a9f084a8fb342dd9`
+  - Gzipped tarball of bisulfite genome for use with Bismark.
+  - Creation details [here](https://github.com/urol-e5/timeseries_molecular/blob/f8b2e0100ecaa9c0d008f7466cabdf54ab261de8/D-Apul/code/00.21-D-Apul-BS-genome.md).
+
 ### Transcripts
 
 
