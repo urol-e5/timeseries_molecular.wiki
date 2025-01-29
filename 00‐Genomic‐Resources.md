@@ -155,6 +155,12 @@ see also:
   - Code [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/timeseries_molecular/blob/99f0563a067ca9d010cb206dfd44b36d8f77de00/E-Peve/code/00.00-genome-GFF-formatting.Rmd) (commit: `99f0563`)
 
 
+- [Bisulfite_Genome.tar.gz](https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/P-eve/data/Bisulfite_Genome.tar.gz) (1.5GB): `https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/P-eve/data/Bisulfite_Genome.tar.gz`
+
+  - MD5 = `5a0d4f699d7d46eb9f996e677841582a`
+  - Gzipped tarball of bisulfite genome for use with Bismark.
+  - Creation details [here](https://github.com/urol-e5/timeseries_molecular/blob/17ffa4e0762f939bcc7e21c890582e94fa63f1ec/E-Peve/code/00.10-E-Peve-BS-genome.md).
+
 ### Transcripts 
 
 - `Porites_evermanni_CDS.fasta` - https://gannet.fish.washington.edu/kdurkin1/deep-dive/E-Peve/data/Porites_evermanni_CDS.fasta
