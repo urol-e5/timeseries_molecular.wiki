@@ -11,7 +11,8 @@ sub-effort D
 #### sRNA-seq  
 - ***  
 
-  - FastQ prefix: `sRNA-`  
+#### WGBS  
+- ***  
 
 ### TRIMMED  
 
@@ -24,6 +25,9 @@ sub-effort D
 - ***  
 
     - ***  
+
+#### WGBS  
+- ***  
 
 ---
 
@@ -40,7 +44,8 @@ sub-effort E
 #### sRNA-seq  
 - ***  
 
-  - FastQ prefix: `sRNA-`  
+#### WGBS  
+- ***  
 
 ### TRIMMED  
 
@@ -53,6 +58,9 @@ sub-effort E
 - ***  
 
     - ***  
+
+#### WGBS  
+- ***  
 
 ---
 
@@ -69,7 +77,8 @@ sub-effort F
 #### sRNA-seq  
 - ***  
 
-  - FastQ prefix: `sRNA-`  
+#### WGBS  
+- ***  
 
 ### TRIMMED  
 
@@ -82,3 +91,6 @@ sub-effort F
 - ***  
 
   - ***  
+
+#### WGBS  
+- ***  
