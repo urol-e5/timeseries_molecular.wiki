@@ -71,7 +71,7 @@ Table denoted samples for D, E, and F
 
 ## Genomic Resources 
 
-see also:
+see also: https://osf.io/y8963/
 
 ### Genome: 
 
