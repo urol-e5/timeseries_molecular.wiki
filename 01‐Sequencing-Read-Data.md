@@ -1,4 +1,4 @@
-## _A. pulchra_  
+## _A.pulchra_  
 sub-effort D  
 
 ### RAW  
@@ -12,7 +12,13 @@ sub-effort D
 - ***  
 
 #### WGBS  
-- ***  
+- [https://owl.fish.washington.edu/nightingales/E5-coral-time-series/30-1067895835/](https://owl.fish.washington.edu/nightingales/E5-coral-time-series/30-1067895835/)
+
+    - See [`00.20-D-Apul-WGBS-reads-FastQC-MultiQC.md#21-download-raw-wgbs-reads`](https://github.com/urol-e5/timeseries_molecular/blob/98ea3d4307f5c373dfa66fa11617d6a29cb24137/D-Apul/code/00.20-D-Apul-WGBS-reads-FastQC-MultiQC.md#21-download-raw-wgbs-reads) for list of samples.
+
+    - [Azenta_30-1067895835_Data_Report.html](https://owl.fish.washington.edu/nightingales/E5-coral-time-series/30-1067895835/Azenta_30-1067895835_Data_Report.html)
+
+    - [`multiqc_report.html`](https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/D-Apul/output/00.20-D-Apul-WGBS-reads-FastQC-MultiQC/raw-fastqc/multiqc_report.html)
 
 ### TRIMMED  
 
@@ -27,7 +33,13 @@ sub-effort D
     - ***  
 
 #### WGBS  
-- ***  
+
+- [https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/D-Apul/output/01.20-D-Apul-WGBS-trimming-fastp-FastQC-MultiQC/](https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/D-Apul/output/01.20-D-Apul-WGBS-trimming-fastp-FastQC-MultiQC/)
+
+
+    - [Trimming details](https://github.com/urol-e5/timeseries_molecular/blob/2072811fa090433d42499823611ddeb22e5e66a1/D-Apul/code/01.20-D-Apul-WGBS-trimming-fastp-FastQC-MultiQC.md)
+
+    - [`multiqc_report.html`](https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/D-Apul/output/01.20-D-Apul-WGBS-trimming-fastp-FastQC-MultiQC/multiqc_report.html)
 
 ---
 
