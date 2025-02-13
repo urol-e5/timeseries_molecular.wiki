@@ -57,7 +57,15 @@ sub-effort E
 - ***  
 
 #### WGBS  
-- ***  
+- [https://owl.fish.washington.edu/nightingales/E5-coral-time-series/30-1067895835/](https://owl.fish.washington.edu/nightingales/E5-coral-time-series/30-1067895835/)
+
+  - Libraries were made/sequenced by Azenta. Azenta uses the [NEBNext® Enzymatic Methyl-seq Kit](https://www.neb.com/en-us/products/e7120-nebnext-enzymatic-methyl-seq-kit). So, these data libraries are _directional_ (useful info for Bismark methylation alignments).
+
+    - See [`00.20-E-Peve-WGBS-reads-FastQC-MultiQC.md#22-download-raw-wgbs-reads`](https://github.com/urol-e5/timeseries_molecular/blob/66c07f6344a6a3fc0c56946269d80420fc54c60b/E-Peve/code/00.20-E-Peve-WGBS-reads-FastQC-MultiQC.md#22-download-raw-wgbs-reads) for list of samples.
+
+    - [Azenta_30-1067895835_Data_Report.html](https://owl.fish.washington.edu/nightingales/E5-coral-time-series/30-1067895835/Azenta_30-1067895835_Data_Report.html)
+
+    - [`multiqc_report.html`](https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/E-Peve/data/wgbs-raw-fastqs/multiqc_report.html)
 
 ### TRIMMED  
 
