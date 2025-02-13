@@ -71,8 +71,14 @@ sub-effort E
 
     - ***  
 
-#### WGBS  
-- ***  
+#### WGBS
+
+- [https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/E-Peve/output/01.00-E-Peve-WGBS-trimming-fastp-FastQC-MultiQC/](https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/E-Peve/output/01.00-E-Peve-WGBS-trimming-fastp-FastQC-MultiQC/)
+
+
+    - [Trimming details](https://github.com/urol-e5/timeseries_molecular/blob/66c07f6344a6a3fc0c56946269d80420fc54c60b/E-Peve/code/01.00-E-Peve-WGBS-trimming-fastp-FastQC-MultiQC.md)
+
+    - [`multiqc_report.html`](https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/E-Peve/output/01.00-E-Peve-WGBS-trimming-fastp-FastQC-MultiQC/multiqc_report.html)
 
 ---
 
