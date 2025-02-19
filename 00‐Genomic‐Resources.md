@@ -148,11 +148,11 @@ see also:
   - md5: `8e58bf0417bab85a2882f95fb2e8bb56`
 
 
-- `Porites_evermanni_validated.gff3`: https://github.com/urol-e5/timeseries_molecular/blob/99f0563a067ca9d010cb206dfd44b36d8f77de00/E-Peve/data/Porites_evermanni_validated.gff3
+- `Porites_evermanni_validated.gff3`: https://github.com/urol-e5/timeseries_molecular/raw/99f0563a067ca9d010cb206dfd44b36d8f77de00/E-Peve/data/Porites_evermanni_validated.gff3
 
   - Code: [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/timeseries_molecular/blob/99f0563a067ca9d010cb206dfd44b36d8f77de00/E-Peve/code/00.00-genome-GFF-formatting.Rmd) (commit: `99f0563`)
 
-- `Porites_evermanni_validated.gtf`: https://github.com/urol-e5/timeseries_molecular/blob/99f0563a067ca9d010cb206dfd44b36d8f77de00/E-Peve/data/Porites_evermanni_validated.gtf
+- `Porites_evermanni_validated.gtf`: https://github.com/urol-e5/timeseries_molecular/raw/99f0563a067ca9d010cb206dfd44b36d8f77de00/E-Peve/data/Porites_evermanni_validated.gtf
 
   - Code [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/timeseries_molecular/blob/99f0563a067ca9d010cb206dfd44b36d8f77de00/E-Peve/code/00.00-genome-GFF-formatting.Rmd) (commit: `99f0563`)
 
@@ -189,7 +189,7 @@ Code for transcripts FastA construction here: https://github.com/urol-e5/deep-di
 
 - `Peve_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/E-Peve/output/Peve_lncRNA.fasta
 
-- `Peve_lncRNA.bed` - https://github.com/urol-e5/deep-dive/blob/main/E-Peve/output/Peve_lncRNA.bed
+- `Peve_lncRNA.bed` - https://raw.githubusercontent.com/urol-e5/deep-dive/7d06209c642f8e080c8066362fd6eb603210701d/E-Peve/output/Peve_lncRNA.bed
 
 
 ### Proteins
@@ -224,11 +224,11 @@ _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369
 
 ### Genes
 
-- `Pocillopora_meandrina_HIv1.genes-validated.gff3`: https://github.com/urol-e5/timeseries_molecular/blob/e4361d794b8a6887bc80a979491cb931e93f3e2a/F-Ptua/data/Pocillopora_meandrina_HIv1.genes-validated.gff3
+- `Pocillopora_meandrina_HIv1.genes-validated.gff3`: https://github.com/urol-e5/timeseries_molecular/raw/d5f546705e3df40558eeaa5c18b122c79d2f4453/F-Ptua/data/Pocillopora_meandrina_HIv1.genes-validated.gff3
 
   - Code: [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/timeseries_molecular/blob/e4361d794b8a6887bc80a979491cb931e93f3e2a/F-Ptua/code/00.00-genome-GFF-formatting.Rmd) (commit: `e4361d7`)
 
-- `Pocillopora_meandrina_HIv1.genes-validated.gtf`: https://github.com/urol-e5/timeseries_molecular/blob/e4361d794b8a6887bc80a979491cb931e93f3e2a/F-Ptua/data/Pocillopora_meandrina_HIv1.genes-validated.gtf
+- `Pocillopora_meandrina_HIv1.genes-validated.gtf`: https://github.com/urol-e5/timeseries_molecular/raw/d5f546705e3df40558eeaa5c18b122c79d2f4453/F-Ptua/data/Pocillopora_meandrina_HIv1.genes-validated.gtf
 
   - Code: [`00.00-genome-GFF-formatting.Rmd`](https://github.com/urol-e5/timeseries_molecular/blob/e4361d794b8a6887bc80a979491cb931e93f3e2a/F-Ptua/code/00.00-genome-GFF-formatting.Rmd) (commit: `e4361d7`)
 
@@ -255,7 +255,7 @@ _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369
 
    - `Pmea_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/F-Pmea/output/02-lncRNA-discovery/Pmea_lncRNA.fasta
 
-   - `Pmea-lncRNA.bed` - https://github.com/urol-e5/deep-dive/blob/main/F-Pmea/output/02-lncRNA-discovery/Pmea_lncRNA.bed
+   - `Pmea-lncRNA.bed` - https://raw.githubusercontent.com/urol-e5/deep-dive/3fa92bfc17eb7c7bb8f3033b018b7560ee2900ee/F-Pmea/output/02-lncRNA-discovery/Pmea_lncRNA.bed
 
 
 
