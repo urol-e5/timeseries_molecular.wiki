@@ -23,9 +23,11 @@ sub-effort D
 ### TRIMMED  
 
 #### RNA-seq  
-- ***  
+- [https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/D-Apul/output/01.00-D-Apul-RNAseq-trimming-fastp-FastQC-MultiQC/](https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/D-Apul/output/01.00-D-Apul-RNAseq-trimming-fastp-FastQC-MultiQC/)
 
-    - ***  
+    - [Trimming details](https://github.com/urol-e5/timeseries_molecular/blob/68ac28e89f1f351e704f14060a8b1c12be364cfb/D-Apul/code/01.00-D-Apul-RNAseq-trimming-fastp-FastQC-MultiQC.md)
+
+    - [`multiqc_report.html`](https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/D-Apul/output/01.00-D-Apul-RNAseq-trimming-fastp-FastQC-MultiQC/multiqc_report.html)
 
 #### sRNA-seq  
 - ***  
