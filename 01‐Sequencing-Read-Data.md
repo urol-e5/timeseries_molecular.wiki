@@ -72,9 +72,11 @@ sub-effort E
 ### TRIMMED  
 
 #### RNA-seq  
-- ***  
+- [https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/E-Peve/output/01.00-E-Peve-RNAseq-trimming-fastp-FastQC-MultiQC/](https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/E-Peve/output/01.00-E-Peve-RNAseq-trimming-fastp-FastQC-MultiQC/)
 
-  - ***  
+    - [Trimming details](https://github.com/urol-e5/timeseries_molecular/blob/3b9cad0f2a47af1bb0e2417fd458e92285a1ee35/E-Peve/code/01.00-E-Peve-RNAseq-trimming-fastp-FastQC-MultiQC.md)
+
+    - [`multiqc_report.html`](https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/E-Peve/output/01.00-E-Peve-RNAseq-trimming-fastp-FastQC-MultiQC/multiqc_report.html)
 
 #### sRNA-seq  
 - ***  
