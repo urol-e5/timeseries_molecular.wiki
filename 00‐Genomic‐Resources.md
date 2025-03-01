@@ -222,6 +222,14 @@ _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369
 - [https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.assembly.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/Pocillopora_meandrina_HIv1.assembly.fasta)
     - Downloaded 20230519: <http://cyanophora.rutgers.edu/Pocillopora_meandrina/>
 
+### Bisulfite Genome
+
+- [Bisulfite_Genome.tar.gz](https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/F-Ptua/data/Bisulfite_Genome.tar.gz) (1.5GB): `https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/F-Ptua/data/Bisulfite_Genome.tar.gz`
+
+  - MD5 = `3cef8ba7316aa2bb15eafbbb438470f2`
+  - Gzipped tarball of bisulfite genome for use with Bismark.
+  - Creation details in [00.21-F-Ptua-BS-genome.md](https://github.com/urol-e5/timeseries_molecular/blob/7b0bb87d1c75abce7b1a486b8718f10e43d42bfe/F-Ptua/code/00.21-F-Ptua-BS-genome.md).
+
 ### Genes
 
 - `Pocillopora_meandrina_HIv1.genes-validated.gff3`: https://github.com/urol-e5/timeseries_molecular/raw/d5f546705e3df40558eeaa5c18b122c79d2f4453/F-Ptua/data/Pocillopora_meandrina_HIv1.genes-validated.gff3
