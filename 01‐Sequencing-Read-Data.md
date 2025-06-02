@@ -90,7 +90,7 @@ sub-effort E
   - Libraries were made/sequenced by Azenta. Azenta uses the [NEBNext® Enzymatic Methyl-seq Kit](https://www.neb.com/en-us/products/e7120-nebnext-enzymatic-methyl-seq-kit). So, these libraries are _directional_ (useful info for Bismark methylation alignments).
 
 
-  - [Trimming details](https://github.com/urol-e5/timeseries_molecular/blob/66c07f6344a6a3fc0c56946269d80420fc54c60b/E-Peve/code/01.00-E-Peve-WGBS-trimming-fastp-FastQC-MultiQC.md)
+  - [Trimming details](https://github.com/urol-e5/timeseries_molecular/blob/main/E-Peve/code/01.00-E-Peve-WGBS-trimming-fastp-FastQC-MultiQC.md)
 
   - [`multiqc_report.html`](https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/E-Peve/output/01.00-E-Peve-WGBS-trimming-fastp-FastQC-MultiQC/multiqc_report.html)
 
@@ -140,6 +140,6 @@ sub-effort F
   - Libraries were made/sequenced by Azenta. Azenta uses the [NEBNext® Enzymatic Methyl-seq Kit](https://www.neb.com/en-us/products/e7120-nebnext-enzymatic-methyl-seq-kit). So, these libraries are _directional_ (useful info for Bismark methylation alignments).
 
 
-  - [Trimming details](https://github.com/urol-e5/timeseries_molecular/blob/960d871c2d54d5c3fbdf3665a7fb4bafe68f88c7/F-Ptua/code/01.00-F-Ptua-WGBS-trimming-fastp-FastQC-MultiQC.md)
+  - [Trimming details](https://github.com/urol-e5/timeseries_molecular/blob/main/F-Ptua/code/01.00-F-Ptua-WGBS-trimming-fastp-FastQC-MultiQC.md)
 
   - [`multiqc_report.html`](https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/F-Ptua/output/01.00-F-Ptua-WGBS-trimming-fastp-FastQC-MultiQC/multiqc_report.html)
