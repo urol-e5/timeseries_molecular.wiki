@@ -4,9 +4,9 @@ sub-effort D
 ### RAW  
 
 #### RNA-seq  
-- ***  
+- [https://owl.fish.washington.edu/nightingales/E5-coral-time-series/30-1047560508/](https://owl.fish.washington.edu/nightingales/E5-coral-time-series/30-1047560508/)
 
-  - Sequencing report: ***  
+  - Sequencing report: [https://owl.fish.washington.edu/nightingales/E5-coral-time-series/30-1047560508/Azenta_30-1047560508_Data_Report.html](https://owl.fish.washington.edu/nightingales/E5-coral-time-series/30-1047560508/Azenta_30-1047560508_Data_Report.html)  
 
 #### sRNA-seq  
 - ***  
@@ -51,9 +51,9 @@ sub-effort E
 ### RAW  
 
 #### RNA-seq  
-- ***  
+- [https://owl.fish.washington.edu/nightingales/E5-coral-time-series/30-1047560508/](https://owl.fish.washington.edu/nightingales/E5-coral-time-series/30-1047560508/)
 
-  - Sequencing report: ***  
+  - Sequencing report: [https://owl.fish.washington.edu/nightingales/E5-coral-time-series/30-1047560508/Azenta_30-1047560508_Data_Report.html](https://owl.fish.washington.edu/nightingales/E5-coral-time-series/30-1047560508/Azenta_30-1047560508_Data_Report.html)  
 
 #### sRNA-seq  
 - ***  
@@ -102,9 +102,9 @@ sub-effort F
 ### RAW  
 
 #### RNA-seq  
-- ***  
+- [https://owl.fish.washington.edu/nightingales/E5-coral-time-series/30-1047560508/](https://owl.fish.washington.edu/nightingales/E5-coral-time-series/30-1047560508/)
 
-  - Sequencing report: ***  
+  - Sequencing report: [https://owl.fish.washington.edu/nightingales/E5-coral-time-series/30-1047560508/Azenta_30-1047560508_Data_Report.html](https://owl.fish.washington.edu/nightingales/E5-coral-time-series/30-1047560508/Azenta_30-1047560508_Data_Report.html)  
 
 #### sRNA-seq  
 - ***  
