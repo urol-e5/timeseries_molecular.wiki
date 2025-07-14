@@ -33,6 +33,8 @@ RNA-seq:
 
 - Genes: https://github.com/urol-e5/timeseries_molecular/blob/main/F-Ptua/output/02.20-F-Ptua-RNAseq-alignment-HiSat2/ptua-gene_count_matrix.csv
 
+- Genes: https://gannet.fish.washington.edu/metacarcinus/E5/Ptuahiniensis/20250421_RNAseq/salmon.merged.gene_counts.tsv (nb: https://shellywanamaker.github.io/400th-post/)
+
 - Transcripts: https://github.com/urol-e5/timeseries_molecular/blob/main/F-Ptua/output/02.20-F-Ptua-RNAseq-alignment-HiSat2/ptua-transcript_count_matrix.csv
 
 Code:
