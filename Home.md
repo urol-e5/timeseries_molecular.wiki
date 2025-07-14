@@ -1,5 +1,8 @@
 Welcome to the timeseries_molecular wiki!
 
+
+Some general data description info. For 3 species, looking at 10 colonies, across 4 timepoints. ?
+
 See menu at right.
 
 Note there are various versions of this repo in a more fuller state:
