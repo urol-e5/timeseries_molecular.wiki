@@ -11,6 +11,13 @@ Code:
 - https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/code/02.20-D-Apul-RNAseq-alignment-HiSat2.md
 
 
+miRNA:
+
+lncRNA:
+
+
+DNA methylation:
+
 ---
 
 ## _P. evermanni_
