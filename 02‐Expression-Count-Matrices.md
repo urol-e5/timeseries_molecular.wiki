@@ -16,7 +16,16 @@ miRNA:
 lncRNA:
 
 
-DNA methylation:
+WGBS:
+
+- CpG Loci:  https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/output/22.5-Apul-multiomic-SR/Apul-filtered-WGBS-CpG-counts.csv
+
+- CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/20250728_meth_Apul/merged-WGBS-CpG-counts_filtered.csv (nb: https://shellywanamaker.github.io/405th-post/)
+
+Code: 
+
+- https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/code/22.5-Apul-multiomic-machine-learning-sr.Rmd
+
 
 ---
 
@@ -33,6 +42,12 @@ Code:
 
 - https://github.com/urol-e5/timeseries_molecular/blob/main/E-Peve/code/02.20-E-Peve-RNAseq-alignment-HiSat2.md
 
+WGBS:
+
+- CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/Pevermanni/20250728_meth_Peve/merged-WGBS-CpG-counts.csv (nb: https://shellywanamaker.github.io/404th-post/)
+
+Code: https://github.com/urol-e5/timeseries_molecular/blob/main/E-Peve/code/11-Peve-bismark.md and https://github.com/urol-e5/timeseries_molecular/blob/main/E-Peve/code/11.1-Peve-WGBS-merge-cov-files.sh
+
 ---
 ## _P. tuahiniensis_
 
@@ -47,3 +62,9 @@ RNA-seq:
 Code:
 
 - https://github.com/urol-e5/timeseries_molecular/blob/main/F-Ptua/code/02.20-F-Ptua-RNAseq-alignment-HiSat2.md
+
+WGBS:
+
+- CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/Ptuahiniensis/20250728_meth_Ptua/merged-WGBS-CpG-counts.csv (nb: https://shellywanamaker.github.io/404th-post/)
+
+Code:
