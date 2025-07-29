@@ -67,4 +67,4 @@ WGBS:
 
 - CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/Ptuahiniensis/20250728_meth_Ptua/merged-WGBS-CpG-counts.csv (nb: https://shellywanamaker.github.io/404th-post/)
 
-Code:
+Code:https://github.com/urol-e5/timeseries_molecular/blob/main/F-Ptua/code/02.22-F-Ptua-EMseq-alignment-Bismark.md and https://github.com/urol-e5/timeseries_molecular/blob/main/F-Ptua/code/02.23-F-Ptua-EMseq-mergeCov.sh
