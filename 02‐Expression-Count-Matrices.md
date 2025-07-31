@@ -1,35 +1,33 @@
-## _A. pulchra_
+# _A. pulchra_
 
-RNA-seq:
+## RNA-seq:
 
 - Genes: https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/output/02.20-D-Apul-RNAseq-alignment-HiSat2/apul-gene_count_matrix.csv
 
 - Transcripts: https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/output/02.20-D-Apul-RNAseq-alignment-HiSat2/apul-transcript_count_matrix.csv
 
-Code:
-
-- https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/code/02.20-D-Apul-RNAseq-alignment-HiSat2.md
+   Code: https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/code/02.20-D-Apul-RNAseq-alignment-HiSat2.md
 
 
-miRNA:
+## miRNA:
 
-lncRNA:
+## lncRNA:
 
 
-WGBS:
+## WGBS:
 
 - CpG Loci:  https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/output/22.5-Apul-multiomic-SR/Apul-filtered-WGBS-CpG-counts.csv
 
+  Code: https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/code/22.5-Apul-multiomic-machine-learning-sr.Rmd
+
 - CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/20250728_meth_Apul/merged-WGBS-CpG-counts_filtered.csv (nb: https://shellywanamaker.github.io/405th-post/)
 
-Code: 
 
-- https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/code/22.5-Apul-multiomic-machine-learning-sr.Rmd
 
 
 ---
 
-## _P. evermanni_
+# _P. evermanni_
 
 
 RNA-seq:
