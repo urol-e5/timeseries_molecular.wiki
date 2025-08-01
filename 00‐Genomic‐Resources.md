@@ -71,10 +71,11 @@ Average sequence length: 2978815.61 bp
 
 ### lncRNA 
 
-- `Apul_lncRNA.bed` - https://gannet.fish.washington.edu/seashell/bu-github/deep-dive-expression/D-Apul/output/10.1-Apul-lncRNA/Apul_lncRNA.bed
+- `lncRNA.gtf` - https://gannet.fish.washington.edu/v1_web/owlshell/bu-github/timeseries_molecular/D-Apul/output/31-Apul-lncRNA-discovery/lncRNA.gtf
 
-- `Apul_lncRNA.fasta` - https://gannet.fish.washington.edu/seashell/bu-github/deep-dive-expression/D-Apul/output/10.1-Apul-lncRNA/Apul_lncRNA.fasta
-
+- `lncRNA.fasta` - https://gannet.fish.washington.edu/v1_web/owlshell/bu-github/timeseries_molecular/D-Apul/output/31-Apul-lncRNA-discovery/lncRNA.fasta
+  
+  - code: https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/code/31-Apul-lncRNA-discovery.qmd
 
 
 ---
