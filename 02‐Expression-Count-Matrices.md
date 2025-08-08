@@ -16,11 +16,14 @@
 
 ## WGBS:
 
+_Below are outputs from two Bismark runs (should be similar)_
+
 - CpG Loci:  https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/output/22.5-Apul-multiomic-SR/Apul-filtered-WGBS-CpG-counts.csv
 
   Code: https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/code/22.5-Apul-multiomic-machine-learning-sr.Rmd
 
-- CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/20250728_meth_Apul/merged-WGBS-CpG-counts_filtered.csv (nb: https://shellywanamaker.github.io/405th-post/)
+- CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/20250728_meth_Apul/merged-WGBS-CpG-counts_filtered.csv 
+  Code : https://shellywanamaker.github.io/405th-post/)
 
 
 
