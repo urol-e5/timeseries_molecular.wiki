@@ -11,6 +11,8 @@
 
 ## miRNA:
 
+`Apul_miRNA_counts_formatted.txt` - https://github.com/urol-e5/timeseries_molecular/raw/refs/heads/main/M-multi-species/output/10-format-miRNA-counts/Apul_miRNA_counts_formatted.txt
+
 ## lncRNA:
 
 
@@ -44,6 +46,10 @@ Code:
 
 - https://github.com/urol-e5/timeseries_molecular/blob/main/E-Peve/code/02.20-E-Peve-RNAseq-alignment-HiSat2.md
 
+miRNA:
+
+`Peve_miRNA_counts_formatted.txt` - https://github.com/urol-e5/timeseries_molecular/raw/refs/heads/main/M-multi-species/output/10-format-miRNA-counts/Peve_miRNA_counts_formatted.txt
+
 WGBS:
 
 - CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/Pevermanni/20250728_meth_Peve/merged-WGBS-CpG-counts.csv (nb: https://shellywanamaker.github.io/404th-post/)
@@ -64,6 +70,10 @@ RNA-seq:
 Code:
 
 - https://github.com/urol-e5/timeseries_molecular/blob/main/F-Ptua/code/02.20-F-Ptua-RNAseq-alignment-HiSat2.md
+
+miRNA:
+
+`Ptuh_miRNA_counts_formatted.txt` - https://github.com/urol-e5/timeseries_molecular/raw/refs/heads/main/M-multi-species/output/10-format-miRNA-counts/Ptuh_miRNA_counts_formatted.txt
 
 WGBS:
 
