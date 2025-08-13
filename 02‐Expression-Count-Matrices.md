@@ -36,7 +36,7 @@ _Below are outputs from two Bismark runs (should be similar)_
 # _P. evermanni_
 
 
-RNA-seq:
+## RNA-seq:
 
 - Genes: https://github.com/urol-e5/timeseries_molecular/blob/main/E-Peve/output/02.20-E-Peve-RNAseq-alignment-HiSat2/peve-gene_count_matrix.csv
 
@@ -46,20 +46,20 @@ Code:
 
 - https://github.com/urol-e5/timeseries_molecular/blob/main/E-Peve/code/02.20-E-Peve-RNAseq-alignment-HiSat2.md
 
-miRNA:
+## miRNA:
 
 `Peve_miRNA_counts_formatted.txt` - https://github.com/urol-e5/timeseries_molecular/raw/refs/heads/main/M-multi-species/output/10-format-miRNA-counts/Peve_miRNA_counts_formatted.txt
 
-WGBS:
+## WGBS:
 
 - CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/Pevermanni/20250728_meth_Peve/merged-WGBS-CpG-counts.csv (nb: https://shellywanamaker.github.io/404th-post/)
 
 Code: https://github.com/urol-e5/timeseries_molecular/blob/main/E-Peve/code/11-Peve-bismark.md and https://github.com/urol-e5/timeseries_molecular/blob/main/E-Peve/code/11.1-Peve-WGBS-merge-cov-files.sh
 
 ---
-## _P. tuahiniensis_
+# _P. tuahiniensis_
 
-RNA-seq:
+## RNA-seq:
 
 - Genes: https://github.com/urol-e5/timeseries_molecular/blob/main/F-Ptua/output/02.20-F-Ptua-RNAseq-alignment-HiSat2/ptua-gene_count_matrix.csv
 
@@ -71,11 +71,11 @@ Code:
 
 - https://github.com/urol-e5/timeseries_molecular/blob/main/F-Ptua/code/02.20-F-Ptua-RNAseq-alignment-HiSat2.md
 
-miRNA:
+## miRNA:
 
 `Ptuh_miRNA_counts_formatted.txt` - https://github.com/urol-e5/timeseries_molecular/raw/refs/heads/main/M-multi-species/output/10-format-miRNA-counts/Ptuh_miRNA_counts_formatted.txt
 
-WGBS:
+## WGBS:
 
 - CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/Ptuahiniensis/20250728_meth_Ptua/merged-WGBS-CpG-counts.csv (nb: https://shellywanamaker.github.io/404th-post/)
 
