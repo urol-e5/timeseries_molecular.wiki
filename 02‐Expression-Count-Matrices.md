@@ -29,8 +29,14 @@ _Below are outputs from two Bismark runs (should be similar)_
 
   Code : https://shellywanamaker.github.io/405th-post/)
 
+## Genomic variants:
+
+- called from RNA-seq fastqs: https://gannet.fish.washington.edu/metacarcinus/E5/20250722_rnavar_Apul/result/variant_calling/Apul.rnavar.merged-filtered-true.vcf.gz
+     - code: https://shellywanamaker.github.io/407th-post/
 
 
+- called from WGBS fastqs: https://gannet.fish.washington.edu/metacarcinus/E5/20250717_biscuit_Apul/merged-filtered-true.vcf.gz
+     - code: https://shellywanamaker.github.io/406th-post/
 
 ---
 
@@ -57,6 +63,14 @@ Code:
 
 Code: https://github.com/urol-e5/timeseries_molecular/blob/main/E-Peve/code/11-Peve-bismark.md and https://github.com/urol-e5/timeseries_molecular/blob/main/E-Peve/code/11.1-Peve-WGBS-merge-cov-files.sh
 
+## Genomic variants:
+
+- called from RNA-seq fastqs: https://gannet.fish.washington.edu/metacarcinus/E5/Pevermanni/20250722_rnavar/result/variant_calling/Peve.rnavar.merged-filtered-true.vcf.gz
+     - code: https://shellywanamaker.github.io/407th-post/
+
+- called from WGBS fastqs: https://gannet.fish.washington.edu/metacarcinus/E5/Pevermanni/20250717_biscuit_Peve/Peve.biscuit.merged-filtered-true.vcf.gz
+     - code: https://shellywanamaker.github.io/406th-post/
+
 ---
 # _P. tuahiniensis_
 
@@ -81,3 +95,11 @@ Code:
 - CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/Ptuahiniensis/20250728_meth_Ptua/merged-WGBS-CpG-counts.csv (nb: https://shellywanamaker.github.io/404th-post/)
 
 Code:https://github.com/urol-e5/timeseries_molecular/blob/main/F-Ptua/code/02.22-F-Ptua-EMseq-alignment-Bismark.md and https://github.com/urol-e5/timeseries_molecular/blob/main/F-Ptua/code/02.23-F-Ptua-EMseq-mergeCov.sh
+
+## Genomic variants:
+
+- called from RNA-seq fastqs: https://gannet.fish.washington.edu/metacarcinus/E5/Ptuahiniensis/20250721_rnavar/result/variant_calling/Ptua.rnavar.merged-filtered-true.vcf.gz
+     - code: https://shellywanamaker.github.io/407th-post/
+
+- called from WGBS fastqs: https://gannet.fish.washington.edu/metacarcinus/E5/Ptuahiniensis/20250714_biscuit/Ptua.biscuit.merged-filtered-true.vcf.gz
+     - code: https://shellywanamaker.github.io/401th-post/
