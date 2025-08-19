@@ -148,12 +148,13 @@ Code for transcripts FastA construction here: https://github.com/urol-e5/deep-di
 
   - md5: `442af6be35fa6870a88db7908aaf25c2`
 
-### lncRNA
+### lncRNA 
 
-- `Peve_lncRNAs.fasta` - https://raw.githubusercontent.com/urol-e5/deep-dive/main/E-Peve/output/Peve_lncRNA.fasta
+- `lncRNA.gtf` - https://gannet.fish.washington.edu/v1_web/owlshell/bu-github/timeseries_molecular/D-Peve/output/12-Peve-lncRNA-discovery/lncRNA.gtf
 
-- `Peve_lncRNA.bed` - https://raw.githubusercontent.com/urol-e5/deep-dive/7d06209c642f8e080c8066362fd6eb603210701d/E-Peve/output/Peve_lncRNA.bed
-
+- `lncRNA.fasta` - https://gannet.fish.washington.edu/v1_web/owlshell/bu-github/timeseries_molecular/D-Peve/output/12-Peve-lncRNA-discovery/lncRNA.fasta
+  
+  - code: https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/code/31-Apul-lncRNA-discovery.qmd
 
 ### Proteins
 
