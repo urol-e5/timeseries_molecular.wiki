@@ -55,7 +55,12 @@ Code:
 
 ## miRNA:
 
-`Peve_miRNA_counts_formatted.txt` - https://github.com/urol-e5/timeseries_molecular/raw/refs/heads/main/M-multi-species/output/10-format-miRNA-counts/Peve_miRNA_counts_formatted.txt
+- `Peve_miRNA_counts_formatted.txt` - https://github.com/urol-e5/timeseries_molecular/raw/refs/heads/main/M-multi-species/output/10-format-miRNA-counts/Peve_miRNA_counts_formatted.txt
+
+## lncRNA: 
+
+- `Peve_lncRNA_counts_filtered.txt` - https://raw.githubusercontent.com/urol-e5/timeseries_molecular/refs/heads/main/E-Peve/output/13-Peve-lncRNA-matrix/Peve_lncRNA_counts_filtered.txt
+
 
 ## WGBS:
 
