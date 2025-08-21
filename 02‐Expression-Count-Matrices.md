@@ -25,7 +25,7 @@ _Below are outputs from two Bismark runs (should be similar)_
 
   Code: https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/code/22.5-Apul-multiomic-machine-learning-sr.Rmd
 
-- CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/20250728_meth_Apul/merged-WGBS-CpG-counts_filtered.csv 
+- CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/20250821_meth_Apul/merged-WGBS-CpG-counts_filtered.csv 
 
   Code : https://shellywanamaker.github.io/405th-post/)
 
@@ -97,7 +97,7 @@ Code:
 
 ## WGBS:
 
-- CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/Ptuahiniensis/20250728_meth_Ptua/merged-WGBS-CpG-counts.csv (nb: https://shellywanamaker.github.io/404th-post/)
+- CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/Ptuahiniensis/20250821_meth_Ptua/merged-WGBS-CpG-counts_filtered.csv (nb: https://shellywanamaker.github.io/404th-post/)
 
 Code:https://github.com/urol-e5/timeseries_molecular/blob/main/F-Ptua/code/02.22-F-Ptua-EMseq-alignment-Bismark.md and https://github.com/urol-e5/timeseries_molecular/blob/main/F-Ptua/code/02.23-F-Ptua-EMseq-mergeCov.sh
 
