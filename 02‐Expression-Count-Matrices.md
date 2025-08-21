@@ -19,7 +19,7 @@
 
 ## WGBS:
 
-_Below are outputs from two Bismark runs (should be similar)_
+_Below are outputs from two Bismark runs (should be similar). Both exclude ACR-225-TP1 because it had poor alignment_
 
 - CpG Loci:  https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/output/22.5-Apul-multiomic-SR/Apul-filtered-WGBS-CpG-counts.csv
 
@@ -63,6 +63,7 @@ Code:
 
 
 ## WGBS:
+_Matrix excludes POR-73-TP2 because it had poor alignment (see [multiqc](https://gannet.fish.washington.edu/metacarcinus/E5/Pevermanni/20250619_methylseq/multiqc/bismark/multiqc_report.html))_
 
 - CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/Pevermanni/20250728_meth_Peve/merged-WGBS-CpG-counts.csv (nb: https://shellywanamaker.github.io/404th-post/)
 
