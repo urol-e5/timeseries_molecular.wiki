@@ -45,7 +45,7 @@ _Below are outputs from two Bismark runs (should be similar)_
 
 ## RNA-seq:
 
-- Genes: https://github.com/urol-e5/timeseries_molecular/blob/main/E-Peve/output/02.20-E-Peve-RNAseq-alignment-HiSat2/peve-gene_count_matrix.csv
+- Genes: https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/E-Peve/output/02.20-E-Peve-RNAseq-alignment-HiSat2/peve-gene_count_matrix.csv
 
 - Transcripts: https://github.com/urol-e5/timeseries_molecular/blob/main/E-Peve/output/02.20-E-Peve-RNAseq-alignment-HiSat2/peve-transcript_count_matrix.csv
 
@@ -59,7 +59,7 @@ Code:
 
 ## lncRNA: 
 
-- `Peve_lncRNA_counts_filtered.txt` - https://raw.githubusercontent.com/urol-e5/timeseries_molecular/refs/heads/main/E-Peve/output/13-Peve-lncRNA-matrix/Peve_lncRNA_counts_filtered.txt
+- `Peve_lncRNA_counts_filtered.txt` - https://gannet.fish.washington.edu/v1_web/owlshell/bu-github/timeseries_molecular/E-Peve/output/13-Peve-lncRNA-matrix/Peve_lncRNA_counts_filtered.txt
 
 
 ## WGBS:
