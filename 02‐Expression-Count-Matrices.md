@@ -65,7 +65,7 @@ Code:
 ## WGBS:
 _Matrix excludes POR-73-TP2 because it had poor alignment (see [multiqc](https://gannet.fish.washington.edu/metacarcinus/E5/Pevermanni/20250619_methylseq/multiqc/bismark/multiqc_report.html))_
 
-- CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/Pevermanni/20250728_meth_Peve/merged-WGBS-CpG-counts.csv (nb: https://shellywanamaker.github.io/404th-post/)
+- CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/Pevermanni/20250821_meth_Peve/merged-WGBS-CpG-counts_filtered.csv (nb: https://shellywanamaker.github.io/404th-post/)
 
 Code: https://github.com/urol-e5/timeseries_molecular/blob/main/E-Peve/code/11-Peve-bismark.md and https://github.com/urol-e5/timeseries_molecular/blob/main/E-Peve/code/11.1-Peve-WGBS-merge-cov-files.sh
 
