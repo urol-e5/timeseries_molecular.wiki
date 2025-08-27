@@ -59,7 +59,7 @@ Code:
 
 ## lncRNA: 
 
-- `Peve_lncRNA_counts_filtered.txt` - https://gannet.fish.washington.edu/v1_web/owlshell/bu-github/timeseries_molecular/E-Peve/output/13-Peve-lncRNA-matrix/Peve_lncRNA_counts_filtered.txt
+- `lncRNA_counts.clean.filtered.txt` - https://gannet.fish.washington.edu/v1_web/owlshell/bu-github/timeseries_molecular/E-Peve/output/12-Peve-lncRNA-discovery/lncRNA_counts.clean.filtered.txt
 
 
 ## WGBS:
