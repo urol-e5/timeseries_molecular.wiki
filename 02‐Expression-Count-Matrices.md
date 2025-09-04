@@ -19,7 +19,17 @@
 
 ## WGBS:
 
-_Below are outputs from two Bismark runs (should be similar). Both exclude ACR-225-TP1 because it had poor alignment_
+_Below are outputs from 3 Bismark runs (two with AS threshold of -0.6 and one with -0.8. The two -0.6 runs were done with slightly different pipelines). For matrices with sample coverage in all samples, ACR-225-TP1 was excluded because it had poor alignment_
+
+| Species | Alignment Score | Sample coverage (n) | # CpGs   | Matrix                                                                                                                                          | Code                                                                                                              |
+|:-------:|:---------------:|:-------------------:|----------|-------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
+|   Apul  |       -0.8      |         >= 1        | 12218185 | https://gannet.fish.washington.edu/metacarcinus/E5/20250903_meth_Apul/merged-WGBS-CpG-counts.csv                                                | https://shellywanamaker.github.io/405th-post/                                                                     |
+|   Apul  |       -0.8      |         >=20        |  6566307 | https://gannet.fish.washington.edu/metacarcinus/E5/20250903_meth_Apul/merged-WGBS-CpG-counts_filtered_n20.csv                                   | https://shellywanamaker.github.io/405th-post/                                                                     |
+|   Apul  |       -0.8      |       39 (all)      |   124487 | https://gannet.fish.washington.edu/metacarcinus/E5/20250903_meth_Apul/merged-WGBS-CpG-counts_filtered.csv                                       | https://shellywanamaker.github.io/405th-post/                                                                     |
+|   Apul  |       -0.6      |         >=1         | 12087797 | https://gannet.fish.washington.edu/metacarcinus/E5/20250821_meth_Apul/merged-WGBS-CpG-counts.csv                                                | https://shellywanamaker.github.io/405th-post/                                                                     |
+|   Apul  |       -0.6      |       39 (all)      |    96772 | https://gannet.fish.washington.edu/metacarcinus/E5/20250821_meth_Apul/merged-WGBS-CpG-counts_filtered.csv                                       | https://shellywanamaker.github.io/405th-post/                                                                     |
+|   Apul  |       -0.6      |         >=1         | 12093025 | NA                                                                                                                                              | https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/code/22.5-Apul-multiomic-machine-learning-sr.Rmd |
+|   Apul  |       -0.6      |       39 (all)      |    96785 | https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/D-Apul/output/22.5-Apul-multiomic-SR/Apul-filtered-WGBS-CpG-counts.csv | https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/code/22.5-Apul-multiomic-machine-learning-sr.Rmd |
 
 - CpG Loci:  https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/output/22.5-Apul-multiomic-SR/Apul-filtered-WGBS-CpG-counts.csv
 
