@@ -102,7 +102,6 @@ Code:
 
 ## WGBS:
 
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 Species | Alignment Score | Sample coverage (n) | # CpGs | Matrix | Code
 -- | -- | -- | -- | -- | --
 Ptua | -0.8 | >= 1 | 8349814 | https://gannet.fish.washington.edu/metacarcinus/E5/Ptuahiniensis/20250821_meth_Ptua/merged-WGBS-CpG-counts.csv | https://shellywanamaker.github.io/404th-post/
