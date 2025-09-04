@@ -31,14 +31,6 @@ _Below are outputs from 3 Bismark runs (two with AS threshold of -0.6 and one wi
 |   Apul  |       -0.6      |         >=1         | 12093025 | NA                                                                                                                                              | https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/code/22.5-Apul-multiomic-machine-learning-sr.Rmd |
 |   Apul  |       -0.6      |       39 (all)      |    96785 | https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/D-Apul/output/22.5-Apul-multiomic-SR/Apul-filtered-WGBS-CpG-counts.csv | https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/code/22.5-Apul-multiomic-machine-learning-sr.Rmd |
 
-- CpG Loci:  https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/output/22.5-Apul-multiomic-SR/Apul-filtered-WGBS-CpG-counts.csv
-
-  Code: https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/code/22.5-Apul-multiomic-machine-learning-sr.Rmd
-
-- CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/20250821_meth_Apul/merged-WGBS-CpG-counts_filtered.csv 
-
-  Code : https://shellywanamaker.github.io/405th-post/)
-
 ## Genomic variants:
 
 - called from RNA-seq fastqs: https://gannet.fish.washington.edu/metacarcinus/E5/20250722_rnavar_Apul/result/variant_calling/Apul.rnavar.merged-filtered-true.vcf.gz
