@@ -23,9 +23,9 @@ _Below are outputs from 3 Bismark runs (two with AS threshold of -0.6 and one wi
 
 | Species | Alignment Score | Sample coverage (n) | # CpGs   | Matrix                                                                                                                                          | Code                                                                                                              |
 |:-------:|:---------------:|:-------------------:|----------|-------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
-|   Apul  |       -0.8      |         >= 1        | 12218185 | https://gannet.fish.washington.edu/metacarcinus/E5/20250903_meth_Apul/merged-WGBS-CpG-counts.csv                                                | https://shellywanamaker.github.io/405th-post/                                                                     |
-|   Apul  |       -0.8      |         >=20        |  6566307 | https://gannet.fish.washington.edu/metacarcinus/E5/20250903_meth_Apul/merged-WGBS-CpG-counts_filtered_n20.csv                                   | https://shellywanamaker.github.io/405th-post/                                                                     |
-|   Apul  |       -0.8      |       39 (all)      |   124487 | https://gannet.fish.washington.edu/metacarcinus/E5/20250903_meth_Apul/merged-WGBS-CpG-counts_filtered.csv                                       | https://shellywanamaker.github.io/405th-post/                                                                     |
+|   Apul  |       -0.8      |         >= 1        | 12218184 | https://gannet.fish.washington.edu/metacarcinus/E5/20250903_meth_Apul/merged-WGBS-CpG-counts.csv                                                | https://shellywanamaker.github.io/405th-post/                                                                     |
+|   Apul  |       -0.8      |         >=20        |  6566306 | https://gannet.fish.washington.edu/metacarcinus/E5/20250903_meth_Apul/merged-WGBS-CpG-counts_filtered_n20.csv                                   | https://shellywanamaker.github.io/405th-post/                                                                     |
+|   Apul  |       -0.8      |       39 (all)      |   124486 | https://gannet.fish.washington.edu/metacarcinus/E5/20250903_meth_Apul/merged-WGBS-CpG-counts_filtered.csv                                       | https://shellywanamaker.github.io/405th-post/                                                                     |
 |   Apul  |       -0.6      |         >=1         | 12087797 | https://gannet.fish.washington.edu/metacarcinus/E5/20250821_meth_Apul/merged-WGBS-CpG-counts.csv                                                | https://shellywanamaker.github.io/405th-post/                                                                     |
 |   Apul  |       -0.6      |       39 (all)      |    96772 | https://gannet.fish.washington.edu/metacarcinus/E5/20250821_meth_Apul/merged-WGBS-CpG-counts_filtered.csv                                       | https://shellywanamaker.github.io/405th-post/                                                                     |
 |   Apul  |       -0.6      |         >=1         | 12093025 | NA                                                                                                                                              | https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/code/22.5-Apul-multiomic-machine-learning-sr.Rmd |
@@ -65,11 +65,13 @@ Code:
 
 
 ## WGBS:
-_Matrix excludes POR-73-TP2 because it had poor alignment (see [multiqc](https://gannet.fish.washington.edu/metacarcinus/E5/Pevermanni/20250619_methylseq/multiqc/bismark/multiqc_report.html))_
+_For matrix with sample coverage in all samples, POR-73-TP2 was excluded because it had poor alignment (see [multiqc](https://gannet.fish.washington.edu/metacarcinus/E5/Pevermanni/20250619_methylseq/multiqc/bismark/multiqc_report.html))_
 
-- CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/Pevermanni/20250821_meth_Peve/merged-WGBS-CpG-counts_filtered.csv (nb: https://shellywanamaker.github.io/404th-post/)
-
-Code: https://github.com/urol-e5/timeseries_molecular/blob/main/E-Peve/code/11-Peve-bismark.md and https://github.com/urol-e5/timeseries_molecular/blob/main/E-Peve/code/11.1-Peve-WGBS-merge-cov-files.sh
+| Species | Alignment Score | Sample coverage (n) | # CpGs   | Matrix                                                                                                                   | Code                                          |
+|:-------:|:---------------:|:-------------------:|----------|--------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|
+|   Peve  |       -0.8      |         >= 1        | 14281362 | https://gannet.fish.washington.edu/metacarcinus/E5/Pevermanni/20250821_meth_Peve/merged-WGBS-CpG-counts.csv              | https://shellywanamaker.github.io/404th-post/ |
+|   Peve  |       -0.8      |         >=20        |  4751249 | https://gannet.fish.washington.edu/metacarcinus/E5/Pevermanni/20250821_meth_Peve/merged-WGBS-CpG-counts_filtered_n20.csv | https://shellywanamaker.github.io/404th-post/ |
+|   Peve  |       -0.8      |       37 (all)      |   242100 | https://gannet.fish.washington.edu/metacarcinus/E5/Pevermanni/20250821_meth_Peve/merged-WGBS-CpG-counts_filtered.csv     | https://shellywanamaker.github.io/404th-post/ |
 
 ## Genomic variants:
 
@@ -100,9 +102,14 @@ Code:
 
 ## WGBS:
 
-- CpG Loci: https://gannet.fish.washington.edu/metacarcinus/E5/Ptuahiniensis/20250821_meth_Ptua/merged-WGBS-CpG-counts_filtered.csv (nb: https://shellywanamaker.github.io/404th-post/)
+<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+Species | Alignment Score | Sample coverage (n) | # CpGs | Matrix | Code
+-- | -- | -- | -- | -- | --
+Ptua | -0.8 | >= 1 | 8349814 | https://gannet.fish.washington.edu/metacarcinus/E5/Ptuahiniensis/20250821_meth_Ptua/merged-WGBS-CpG-counts.csv | https://shellywanamaker.github.io/404th-post/
+Ptua | -0.8 | >=20 | 6020191 | https://gannet.fish.washington.edu/metacarcinus/E5/Ptuahiniensis/20250821_meth_Ptua/merged-WGBS-CpG-counts_filtered_n20.csv | https://shellywanamaker.github.io/404th-post/
+Ptua | -0.8 | 32 (all) | 1991606 | https://gannet.fish.washington.edu/metacarcinus/E5/Ptuahiniensis/20250821_meth_Ptua/merged-WGBS-CpG-counts_filtered.csv | https://shellywanamaker.github.io/404th-post/
 
-Code:https://github.com/urol-e5/timeseries_molecular/blob/main/F-Ptua/code/02.22-F-Ptua-EMseq-alignment-Bismark.md and https://github.com/urol-e5/timeseries_molecular/blob/main/F-Ptua/code/02.23-F-Ptua-EMseq-mergeCov.sh
+
 
 ## Genomic variants:
 
