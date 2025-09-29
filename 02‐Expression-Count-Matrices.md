@@ -11,7 +11,7 @@
 
 ## miRNA:
 
-- `Apul_miRNA_counts_formatted.txt` - https://github.com/urol-e5/timeseries_molecular/raw/refs/heads/main/M-multi-species/output/10-format-miRNA-counts/Apul_miRNA_counts_formatted.txt
+- `Apul_miRNA_counts_formatted.txt` - https://github.com/urol-e5/timeseries_molecular/raw/refs/heads/main/M-multi-species/output/10.1-format-miRNA-counts-updated/Apul_miRNA_counts_formatted_updated.txt
 
 ## lncRNA: 
 
@@ -57,7 +57,7 @@ Code:
 
 ## miRNA:
 
-- `Peve_miRNA_counts_formatted.txt` - https://github.com/urol-e5/timeseries_molecular/raw/refs/heads/main/M-multi-species/output/10-format-miRNA-counts/Peve_miRNA_counts_formatted.txt
+- `Peve_miRNA_counts_formatted.txt` - https://github.com/urol-e5/timeseries_molecular/raw/refs/heads/main/M-multi-species/output/10.1-format-miRNA-counts-updated/Peve_miRNA_counts_formatted_updated.txt
 
 ## lncRNA: 
 
@@ -98,7 +98,7 @@ Code:
 
 ## miRNA:
 
-`Ptuh_miRNA_counts_formatted.txt` - https://github.com/urol-e5/timeseries_molecular/raw/refs/heads/main/M-multi-species/output/10-format-miRNA-counts/Ptuh_miRNA_counts_formatted.txt
+`Ptuh_miRNA_counts_formatted.txt` - https://github.com/urol-e5/timeseries_molecular/raw/refs/heads/main/M-multi-species/output/10.1-format-miRNA-counts-updated/Ptuh_miRNA_counts_formatted_updated.txt
 
 ## WGBS:
 
