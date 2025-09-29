@@ -32,7 +32,11 @@ sub-effort D
     - [`multiqc_report.html`](https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/D-Apul/output/01.00-D-Apul-RNAseq-trimming-fastp-FastQC-MultiQC/multiqc_report.html)
 
 #### sRNA-seq  
-- ***
+- [https://gannet.fish.washington.edu/kdurkin1/ravenbackups/timeseries_molecular/D-Apul/output/01.10-D-Apul-sRNAseq-trimming-fastp-FastQC-MultiQC/trimmed-fastqs-sRNA/](https://gannet.fish.washington.edu/kdurkin1/ravenbackups/timeseries_molecular/D-Apul/output/01.10-D-Apul-sRNAseq-trimming-fastp-FastQC-MultiQC/trimmed-fastqs-sRNA/)
+
+    - [Trimming details](https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/code/01.10-D-Apul-sRNAseq-trimming-fastp-FastQC-MultiQC.md)
+
+    - [`multiqc_report.html`](https://gannet.fish.washington.edu/kdurkin1/ravenbackups/timeseries_molecular/D-Apul/output/01.10-D-Apul-sRNAseq-trimming-fastp-FastQC-MultiQC/trimmed-fastqc-sRNA/multiqc_report.html)
 
 #### WGBS  
 
@@ -81,9 +85,11 @@ sub-effort E
     - [`multiqc_report.html`](https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/E-Peve/output/01.00-E-Peve-RNAseq-trimming-fastp-FastQC-MultiQC/multiqc_report.html)
 
 #### sRNA-seq  
-- ***  
+- [https://gannet.fish.washington.edu/kdurkin1/ravenbackups/timeseries_molecular/E-Peve/output/01.10-E-Peve-sRNAseq-trimming-fastp-FastQC-MultiQC/trimmed-fastqs-sRNA/](https://gannet.fish.washington.edu/kdurkin1/ravenbackups/timeseries_molecular/E-Peve/output/01.10-E-Peve-sRNAseq-trimming-fastp-FastQC-MultiQC/trimmed-fastqs-sRNA/)
 
-    - ***  
+    - [Trimming details](https://github.com/urol-e5/timeseries_molecular/blob/main/E-Peve/code/01.10-E-Peve-sRNAseq-trimming-fastp-FastQC-MultiQC.md)
+
+    - [`multiqc_report.html`](https://gannet.fish.washington.edu/kdurkin1/ravenbackups/timeseries_molecular/E-Peve/output/01.10-E-Peve-sRNAseq-trimming-fastp-FastQC-MultiQC/trimmed-fastqc-sRNA/multiqc_report.html) 
 
 #### WGBS
 
@@ -134,9 +140,11 @@ sub-effort F
     - [`multiqc_report.html`](https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/F-Ptua/output/01.00-F-Ptua-RNAseq-trimming-fastp-FastQC-MultiQC/multiqc_report.html)
 
 #### sRNA-seq  
-- ***  
+- [https://gannet.fish.washington.edu/kdurkin1/ravenbackups/timeseries_molecular/F-Ptua/output/01.10-F-Ptua-sRNAseq-trimming-fastp-FastQC-MultiQC/trimmed-fastqs-sRNA/](https://gannet.fish.washington.edu/kdurkin1/ravenbackups/timeseries_molecular/F-Ptua/output/01.10-F-Ptua-sRNAseq-trimming-fastp-FastQC-MultiQC/trimmed-fastqs-sRNA/)
 
-  - ***  
+    - [Trimming details](https://github.com/urol-e5/timeseries_molecular/blob/main/F-Ptua/code/01.10-F-Ptua-sRNAseq-trimming-fastp-FastQC-MultiQC.md)
+
+    - [`multiqc_report.html`](https://gannet.fish.washington.edu/kdurkin1/ravenbackups/timeseries_molecular/F-Ptua/output/01.10-F-Ptua-sRNAseq-trimming-fastp-FastQC-MultiQC/trimmed-fastqc-sRNA/multiqc_report.html)  
 
 #### WGBS  
 - [https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/F-Ptua/output/01.00-F-Ptua-WGBS-trimming-fastp-FastQC-MultiQC/](https://gannet.fish.washington.edu/gitrepos/urol-e5/timeseries_molecular/F-Ptua/output/01.00-F-Ptua-WGBS-trimming-fastp-FastQC-MultiQC/)
