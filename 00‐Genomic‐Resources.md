@@ -77,6 +77,9 @@ Average sequence length: 2978815.61 bp
   
   - code: https://github.com/urol-e5/timeseries_molecular/blob/main/D-Apul/code/31-Apul-lncRNA-discovery.qmd
 
+### CG motifs
+
+- `Apulchra-genome-CGmotifs.gff` - https://gannet.fish.washington.edu/kdurkin1/ravenbackups/timeseries_molecular/M-multi-species/output/19-CG-motifs/Apulchra-genome-CGmotifs.gff
 
 ---
 
@@ -162,6 +165,10 @@ Code for transcripts FastA construction here: https://github.com/urol-e5/deep-di
 
 - md5: `3fce204309b6bd6fc03370512f1d81a9`
 
+### CG motifs
+
+- `Porites_evermanni_v1_CGmotifs.gff` - https://gannet.fish.washington.edu/kdurkin1/ravenbackups/timeseries_molecular/M-multi-species/output/19-CG-motifs/Porites_evermanni_v1_CGmotifs.gff
+
 ---
 
 # Pocillopora tuahiniensis
@@ -235,3 +242,8 @@ _[Johnston et al 2023](https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5369
 Downloaded 20230623: <http://cyanophora.rutgers.edu/Pocillopora_meandrina/>
 
 - md5 `85109775369ecd9699bd2251e86ca630`
+
+### CG motifs
+
+- `Pocillopora_meandrina_HIv1.assembly_CGmotifs.gff` - https://gannet.fish.washington.edu/kdurkin1/ravenbackups/timeseries_molecular/M-multi-species/output/19-CG-motifs/Pocillopora_meandrina_HIv1.assembly_CGmotifs.gff
+
